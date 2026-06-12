@@ -10,7 +10,7 @@ import {
 
 import { Button } from "@/components/ui/button";
 
-const Products = ({ product }) => {
+const ProductCard = ({ product }) => {
     return (
         <Card className="group overflow-hidden border border-zinc-800 bg-zinc-950 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500">
             {/* Product Image */}
@@ -64,4 +64,4 @@ const Products = ({ product }) => {
     );
 };
 
-export default Products;
+export default ProductCard;

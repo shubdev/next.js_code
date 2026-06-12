@@ -1,5 +1,5 @@
 import React from 'react'
-import Products from '../../../components/local/products';
+import ProductCard from '../../../components/local/ProductCard';
 
 
 const page = async () => {
@@ -14,7 +14,7 @@ const page = async () => {
             <div className="min-h-screen bg-black p-8">
                 <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                     {res.map((product) => (
-                        <Products key={product.id} product={product} />
+                        <ProductCard key={product.id} product={product} />
                     ))}
                 </div>
             </div>

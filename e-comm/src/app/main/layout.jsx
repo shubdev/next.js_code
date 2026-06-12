@@ -1,19 +1,24 @@
 import React from 'react'
+import Navbar from '@/components/local/Navbar';
+import ThemeProvider from '@/components/theme-provider';
 
 const layout = ({ children }) => {
 
     return (
 
-        <div>
-            <html
-                lang="en"
-                className={`h-full antialiased`}
-            >
-                <body className="min-h-full flex flex-col">
+        <html suppressHydrationWarning lang="en" className={` h-full antialiased`}>
+            <body className="min-h-full flex flex-col gap-4 p-4">
+                <ThemeProvider
+                    attribute="class"
+                    defaultTheme="system"
+                    enableSystem
+                    disableTransitionOnChange
+                >
                     <Navbar />
-                    {children}</body>
-            </html>
-        </div>
+                    {children}
+                </ThemeProvider>
+            </body>
+        </html>
     )
 }
 
